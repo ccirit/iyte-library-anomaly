@@ -10,7 +10,7 @@ Bu bir deneme / öğrenme projesidir. Amaç düşük gereksinimli, yapması kola
 
 | Gereksinim | Sürüm |
 | --- | --- |
-| Unity | **TODO: güncel LTS sürümü belirlenip buraya yazılacak** (herkes aynısını kurmalı) |
+| Unity | **6000.3.3f1** (Unity 6.3 LTS). Herkes aynı sürümü kurmalı |
 | Render pipeline | URP |
 | Git LFS | Gerekli (`git lfs install`) |
 
